@@ -1,10 +1,19 @@
 <div align="center">
 
-# Hi 👋 I'm Joe Lauren — JL *(pronounced “Jill”)*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=3,12,20&height=220&section=header&text=Joe%20Lauren&fontSize=72&animation=fadeIn&fontAlignY=38&desc=Builder%20%7C%20AI%20%7C%20Backend%20%7C%20Cloud%20%7C%20Product&descAlignY=57&descSize=18&fontColor=fff" width="100%" />
 
-**Builder • AI • Backend • Cloud • Product**
+### JL *(pronounced “Jill”)*
 
-**E-Commerce • Health • Legal • Real Estate • Fintech**
+<a href="https://git.io/typing-svg">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=22C55E&center=true&vCenter=true&width=750&lines=AI+Agents+%E2%80%A2+Backend+Systems+%E2%80%A2+Cloud+Infrastructure;Search+%E2%80%A2+Discovery+%E2%80%A2+Commerce+%E2%80%A2+Automation;E-Commerce+%E2%80%A2+Health+%E2%80%A2+Legal+%E2%80%A2+Real+Estate+%E2%80%A2+Fintech"
+    alt="Typing SVG"
+  />
+</a>
+
+<br/>
+
+**Building complex systems and making them feel simple.**
 
 </div>
 
@@ -12,125 +21,157 @@
 
 ## 🧠 About Me
 
-I build intelligent software across **e-commerce, health, legal, real estate, and fintech**—working at the intersection of **AI, backend systems, automation, search, structured data, APIs, and cloud infrastructure**.
+I build software across **e-commerce, health, legal, real estate, and fintech**, working at the intersection of **AI, backend systems, search, structured data, APIs, automation, and cloud infrastructure**.
 
-My focus is turning complex systems into products that are **fast, scalable, reliable, discoverable, and simple to use**.
+My focus is designing systems that are **scalable, reliable, discoverable, secure, and simple to use**.
 
-## 🚀 What I'm Building
-
-- AI agents and intelligent applications
-- Backend APIs and distributed services
-- Search, recommendation, and personalization systems
-- MCP and agent-connected infrastructure
-- UCP and modern commerce integrations
-- AEO and LLM discoverability systems
-- Machine-readable data using Schema.org and JSON-LD
-- Event-driven automation and real-time data pipelines
-- Scalable cloud infrastructure
+I’m especially interested in how **AI agents, machine-readable data, search, commerce infrastructure, and distributed systems** can work together to create better products.
 
 ---
 
-## 📫 Connect With Me
+## 🚀 What I'm Building
 
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KBYIO)
+* AI agents and intelligent applications
+* Backend APIs and distributed services
+* Search, recommendation, and personalization systems
+* Agent-connected infrastructure and tool ecosystems
+* Modern commerce infrastructure using MCP and UCP
+* AEO and LLM discoverability systems
+* Machine-readable data with Schema.org and JSON-LD
+* Event-driven automation and real-time data pipelines
+* Secure, scalable cloud infrastructure
 
 ---
 
 ## 🛠️ Technical Stack
 
+<div align="center">
+
 ### 💻 Languages
 
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Bash](https://img.shields.io/badge/BASH-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
 
 ### 🎨 Frontend
 
-![React](https://img.shields.io/badge/REACT-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
 
 ### ⚙️ Backend, APIs & Security
 
-![FastAPI](https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/NODE.JS-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
-![Webhooks](https://img.shields.io/badge/WEBHOOKS-111827?style=for-the-badge)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![OAuth 2.0](https://img.shields.io/badge/OAUTH_2.0-3C4043?style=for-the-badge&logo=auth0&logoColor=white)
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Webhooks-111827?style=for-the-badge" />
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+<img src="https://img.shields.io/badge/OAuth_2.0-3C4043?style=for-the-badge&logo=auth0&logoColor=white" />
 
-### 🤖 AI, Machine Learning & Data Science
+### 🤖 AI & Machine Learning
 
-![OpenAI](https://img.shields.io/badge/OPENAI-000000?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/CLAUDE-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/HUGGING_FACE-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![PyTorch](https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![pandas](https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-6C63FF?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI_AGENTS-16A34A?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-8B5CF6?style=for-the-badge)
-![Embeddings](https://img.shields.io/badge/EMBEDDINGS-7C3AED?style=for-the-badge)
-![Multimodal AI](https://img.shields.io/badge/MULTIMODAL_AI-9333EA?style=for-the-badge)
+<img src="https://img.shields.io/badge/OpenAI-000000?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/LLMs-6C63FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AI_Agents-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG-8B5CF6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Embeddings-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Multimodal_AI-9333EA?style=for-the-badge" />
 
 ### 🗄️ Data, Search & Discovery
 
-![MongoDB](https://img.shields.io/badge/MONGODB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/REDIS-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Semantic Search](https://img.shields.io/badge/SEMANTIC_SEARCH-7C3AED?style=for-the-badge)
-![Vector Search](https://img.shields.io/badge/VECTOR_SEARCH-6D28D9?style=for-the-badge)
-![Recommendations](https://img.shields.io/badge/RECOMMENDATIONS-9333EA?style=for-the-badge)
-![AEO](https://img.shields.io/badge/AEO-0F766E?style=for-the-badge)
-![Schema.org](https://img.shields.io/badge/SCHEMA.ORG-990000?style=for-the-badge&logo=schema.org&logoColor=white)
-![JSON-LD](https://img.shields.io/badge/JSON--LD-334155?style=for-the-badge)
-![Structured Data](https://img.shields.io/badge/STRUCTURED_DATA-374151?style=for-the-badge)
-![LLM Discovery](https://img.shields.io/badge/LLM_DISCOVERY-111827?style=for-the-badge)
-![Product Discovery](https://img.shields.io/badge/PRODUCT_DISCOVERY-2563EB?style=for-the-badge)
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Semantic_Search-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Vector_Search-6D28D9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Recommendations-9333EA?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AEO-0F766E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Schema.org-990000?style=for-the-badge&logo=schema.org&logoColor=white" />
+<img src="https://img.shields.io/badge/JSON--LD-334155?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Structured_Data-374151?style=for-the-badge" />
 
 ### 🔗 Agent Infrastructure & Protocols
 
-![MCP](https://img.shields.io/badge/MODEL_CONTEXT_PROTOCOL-111827?style=for-the-badge)
-![UCP](https://img.shields.io/badge/UNIVERSAL_COMMERCE_PROTOCOL-2563EB?style=for-the-badge)
-![Agent Orchestration](https://img.shields.io/badge/AGENT_ORCHESTRATION-16A34A?style=for-the-badge)
-![Tool Calling](https://img.shields.io/badge/TOOL_CALLING-7C3AED?style=for-the-badge)
-![Event Driven](https://img.shields.io/badge/EVENT_DRIVEN-9333EA?style=for-the-badge)
+<img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-111827?style=for-the-badge" />
+<img src="https://img.shields.io/badge/UCP-Universal_Commerce_Protocol-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Agent_Orchestration-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Tool_Calling-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Event_Driven-9333EA?style=for-the-badge" />
 
 ### ☁️ Cloud & Infrastructure
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GOOGLE_CLOUD-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Microsoft Azure](https://img.shields.io/badge/MICROSOFT_AZURE-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Amazon EC2](https://img.shields.io/badge/AMAZON_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
-![Amazon ECS](https://img.shields.io/badge/AMAZON_ECS-FF9900?style=for-the-badge&logo=amazonecs&logoColor=white)
-![AWS Fargate](https://img.shields.io/badge/AWS_FARGATE-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![AWS Lambda](https://img.shields.io/badge/AWS_LAMBDA-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
-![Amazon ECR](https://img.shields.io/badge/AMAZON_ECR-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Amazon S3](https://img.shields.io/badge/AMAZON_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
-![Amazon SQS](https://img.shields.io/badge/AMAZON_SQS-FF4F8B?style=for-the-badge&logo=amazonsqs&logoColor=white)
-![Amazon ElastiCache](https://img.shields.io/badge/ELASTICACHE_REDIS-C925D1?style=for-the-badge&logo=redis&logoColor=white)
-![API Gateway](https://img.shields.io/badge/API_GATEWAY-FF4F8B?style=for-the-badge&logo=amazonapigateway&logoColor=white)
-![Amazon CloudWatch](https://img.shields.io/badge/CLOUDWATCH-FF4F8B?style=for-the-badge&logo=amazoncloudwatch&logoColor=white)
-![AWS CloudTrail](https://img.shields.io/badge/AWS_CLOUDTRAIL-8A2BE2?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
 
-### 🔧 DevOps & Tools
+<br/>
 
-![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GITHUB_ACTIONS-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+<img src="https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" />
+<img src="https://img.shields.io/badge/ECS-FF9900?style=for-the-badge&logo=amazonecs&logoColor=white" />
+<img src="https://img.shields.io/badge/Fargate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white" />
+<img src="https://img.shields.io/badge/ECR-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" />
+<img src="https://img.shields.io/badge/SQS-FF4F8B?style=for-the-badge&logo=amazonsqs&logoColor=white" />
+<img src="https://img.shields.io/badge/ElastiCache-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/API_Gateway-FF4F8B?style=for-the-badge&logo=amazonapigateway&logoColor=white" />
+<img src="https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge&logo=amazoncloudwatch&logoColor=white" />
+<img src="https://img.shields.io/badge/CloudTrail-8A2BE2?style=for-the-badge&logo=amazonaws&logoColor=white" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+
+### 🔧 DevOps & Engineering
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+
+</div>
 
 ---
 
+## 🎯 Current Focus
+
 <div align="center">
 
-### AI × Backend × Cloud × Automation × Discovery × Product
+**AI Agents × Backend Systems × Cloud Infrastructure**
+
+**Commerce × Automation × Search × Discovery**
 
 **E-Commerce • Health • Legal • Real Estate • Fintech**
 
+</div>
+
+---
+
+## 📫 Connect
+
+<div align="center">
+
+<a href="https://github.com/KBYIO">
+  <img src="https://img.shields.io/badge/GitHub-KBYIO-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
 **Build complex systems. Make them feel simple.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=3,12,20&height=120&section=footer" width="100%" />
 
 </div>
