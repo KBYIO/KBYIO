@@ -21,7 +21,7 @@
 
 ## 🧠 About Me
 
-I build software across **e-commerce, health, legal, real estate, and fintech**, working at the intersection of **AI, backend systems, search, structured data, APIs, automation, and cloud infrastructure**.
+I build software across **commerce, health, legal, real estate, fintech, and data**, working at the intersection of **AI, backend systems, search, structured data, APIs, automation, and cloud infrastructure**.
 
 My focus is designing systems that are **scalable, reliable, discoverable, secure, and simple to use**.
 
@@ -154,7 +154,7 @@ I’m especially interested in how **AI agents, machine-readable data, search, c
 
 **Commerce × Automation × Search × Discovery**
 
-**E-Commerce • Health • Legal • Real Estate • Fintech**
+**Commerce • Health • Legal • Real Estate • Fintech • Data**
 
 </div>
 
