@@ -6,7 +6,7 @@
 
 <a href="https://git.io/typing-svg">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=22C55E&center=true&vCenter=true&width=750&lines=AI+Agents+%E2%80%A2+Backend+Systems+%E2%80%A2+Cloud+Infrastructure;Search+%E2%80%A2+Discovery+%E2%80%A2+Commerce+%E2%80%A2+Automation;E-Commerce+%E2%80%A2+Health+%E2%80%A2+Legal+%E2%80%A2+Real+Estate+%E2%80%A2+Fintech"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=22C55E&center=true&vCenter=true&width=750&lines=AI+Agents+%E2%80%A2+Backend+Systems+%E2%80%A2+Cloud+Infrastructure;Search+%E2%80%A2+Discovery+%E2%80%A2+Commerce+%E2%80%A2+Automation;Commerce+%E2%80%A2+Health+%E2%80%A2+Legal+%E2%80%A2+Real+Estate+%E2%80%A2+Fintech"
     alt="Typing SVG"
   />
 </a>
